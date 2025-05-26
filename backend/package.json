@@ -4,9 +4,9 @@
   "main": "index.js",
   "license": "MIT",
   "scripts": {
-    "dev": "nodemon  src/server.ts",
-    "build": "tsc",
-    "start": "node dist/src/server.js",
+    "dev": "node init && nodemon  src/server.ts",
+    "build": "node init && tsc",
+    "start": "node init && node dist/src/server.js",
     "prisma:gen": "npx prisma generate --schema prisma/schema.prisma",
     "prisma:migrate": "npx prisma migrate dev --schema=prisma/schema.prisma --name=init",
     "prisma:studio": "npx prisma studio --schema prisma/schema.prisma",

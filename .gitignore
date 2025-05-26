@@ -30,14 +30,8 @@ dist/
 out/
 
 # Environment Variables
-.env
-.env.local
-.env.development
-.env.production
-.env.test
 
 # IDE/Editor
-.vscode/
 .idea/
 *.suo
 *.ntvs*
@@ -74,3 +68,4 @@ coverage/
 .eslintcache
 .prettiercache
 .stylelintcache
+config.bat
